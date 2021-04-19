@@ -23,8 +23,8 @@ function pdist(x)
     result = [dist[i,j] for i=1:size(dist)[1]-1 for j = i+1:size(dist)[2]]
     return result
 end
-a = [1 2; 3 4; 5 6; 7 8]
-pairwise_distance = pdist(a)
+array = [1 2; 3 4; 5 6; 7 8]
+pairwise_distance = pdist(array)
 print(pairwise_distance)
 ```
 ```
